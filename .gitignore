@@ -1,0 +1,22 @@
+# 忽略虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 忽略 IDEA 配置
+.openidea/
+
+# 忽略模型大文件
+bge-base-zh-v1.5/
+
+# 忽略其他可能的大文件
+*.npy
+*.faiss
+
+# 关键：忽略根目录下除了 w2_embedding_faiss 以外的所有内容
+/*
+# 但保留 .gitignore 本身
+!.gitignore
+# 重新包含目标文件夹
+!w2_embedding_faiss/
